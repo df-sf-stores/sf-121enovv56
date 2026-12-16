@@ -1,6 +1,6 @@
 'use client'
 
-import { Link, OrderSummary, PaymentElement, useOrder, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, OrderSummary, PaymentElement, useOrder, useStorefront } from '@shopevy/storefront-core/theme'
 import { DeliveryTracking } from '../DeliveryTracking'
 import { Notice } from '../Notice'
 import { OrderPill } from '../OrderPill'
@@ -162,6 +162,11 @@ export const OrderView = ({ inAccount = false }: { inAccount?: boolean }) => {
             </dl>
           </div>
           <div className={styles.actions}>
+            {order.invoice ? (
+              <Link href={order.invoice.url} className={shop.secondary}>
+                {t('shop.order.invoice', { number: order.invoice.number })}
+              </Link>
+            ) : null}
             <Link href="/" className={shop.secondary}>
               {t('shop.order.keepShopping')}
             </Link>

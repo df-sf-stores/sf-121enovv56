@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { cx } from '../cx'
-import { Checkbox, Form, Link, PhoneField, SubmitButton, TextField, useSignIn, useStorefront, type FieldProblem, type SignInChannel } from '@dripfunnel/storefront-core/theme'
+import { Checkbox, Form, Link, PhoneField, SubmitButton, TextField, useSignIn, useStorefront, type FieldProblem, type SignInChannel } from '@shopevy/storefront-core/theme'
 import shop from '../../styles/shop.module.css'
 import styles from '../../styles/account.module.css'
 

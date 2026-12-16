@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { Link, useReducedMotion } from '@dripfunnel/storefront-core/theme'
+import { Link, useReducedMotion } from '@shopevy/storefront-core/theme'
 import { cx } from '../cx'
 import art from '../../styles/art.module.css'
 import styles from '../../styles/hero.module.css'

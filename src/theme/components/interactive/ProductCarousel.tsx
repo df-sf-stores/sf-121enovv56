@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef, type ReactNode } from 'react'
-import { useReducedMotion } from '@dripfunnel/storefront-core/theme'
+import { useReducedMotion } from '@shopevy/storefront-core/theme'
 import styles from '../../styles/carousel.module.css'
 
 /**
